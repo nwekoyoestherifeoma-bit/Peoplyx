@@ -25,8 +25,8 @@ Peoplyx watches any video footage and automatically:
 3. Upload your own video or use the built-in sample
 
 ## Demo videos
-- output_track.mp4 — people tracked with unique IDs
-- output_count.mp4 — live people counting across a line
+- [people tracking demo] [https://drive.google.com/file/d/1gd6Z5V8B_h9hqRZxeDTtIQIOCghC0YKt/view?usp=drive_link]
+- [people counting demo] [https://drive.google.com/file/d/13nFPJMwjlBtWDfXUNpMttcye0UxeFdeH/view?usp=drive_link]
 
 ## Author
 Built by Esther Ifeoma Nwekoyo  
